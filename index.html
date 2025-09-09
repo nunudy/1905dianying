@@ -1,1 +1,224 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>1905电影网 - 最新高清电影,电视剧,韩剧,综艺,动漫免费在线观看 | 无广告极速播放</title>
+  <meta name="keywords" content="1905电影网,免费电影,在线电视剧,高清韩剧,日本动漫,综艺节目,短剧在线观看,热门影视大全,最新大片,无广告播放,手机电影,追剧网站,电影网,在线电影院,VIP电影,免费追剧,热门影视排行榜">
+  <meta name="description" content="1905电影网提供最新高清电影、热播电视剧、韩剧、日本动漫、综艺、短剧免费在线观看，无需会员，无广告极速播放。海量影视资源每日更新，热门大片、经典好剧、综艺娱乐、动漫番剧应有尽有。支持手机电脑全端观看，热门关键词全面覆盖，是中国大陆用户首选的在线电影院与追剧平台。">
+  <meta name="robots" content="index,follow">
+  <style>
+    body {
+      margin: 0;
+      font-family: "Microsoft YaHei", Arial, sans-serif;
+      background: #0a1a2f;
+      color: #f0f3f9;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(90deg, #003366, #00111a);
+      text-align: center;
+      padding: 2rem 1rem;
+    }
+    header h1 {
+      font-size: 2rem;
+      color: #00c3ff;
+      margin: 0;
+    }
+    header p {
+      color: #bbb;
+      margin-top: 0.5rem;
+    }
+    nav {
+      text-align: center;
+      background: #00111a;
+      padding: 0.8rem;
+    }
+    nav a {
+      margin: 0 0.8rem;
+      text-decoration: none;
+      color: #00c3ff;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+    nav a:hover {
+      color: #ffcc00;
+    }
+    .container {
+      max-width: 960px;
+      margin: 1.5rem auto;
+      padding: 1rem;
+    }
+    .intro {
+      background: rgba(0, 30, 60, 0.9);
+      padding: 1.2rem;
+      border-radius: 10px;
+      margin-bottom: 1.5rem;
+    }
+    .intro h2 {
+      color: #ffcc00;
+      margin-top: 0;
+    }
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      margin: 1rem 0;
+    }
+    .stat {
+      flex: 1 1 45%;
+      background: #001a33;
+      margin: 0.5rem;
+      padding: 1rem;
+      text-align: center;
+      border-radius: 8px;
+      color: #00c3ff;
+    }
+    .sites {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+    }
+    .site-box {
+      background: #001a33;
+      border-radius: 10px;
+      padding: 1rem;
+      transition: transform 0.2s;
+    }
+    .site-box:hover {
+      transform: translateY(-5px);
+    }
+    .site-title {
+      font-size: 1.2rem;
+      font-weight: bold;
+      color: #ffcc00;
+    }
+    .site-desc {
+      font-size: 0.9rem;
+      color: #ddd;
+      margin-top: 0.3rem;
+    }
+    .comments {
+      margin: 2rem 0;
+    }
+    .comments h2 {
+      color: #00c3ff;
+    }
+    .comment-box {
+      background: #001a33;
+      margin-bottom: 0.8rem;
+      padding: 0.8rem;
+      border-radius: 6px;
+      font-size: 0.9rem;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.8rem;
+      color: #777;
+      padding: 1rem;
+      background: #00111a;
+      margin-top: 2rem;
+    }
+    /* 滚动评论效果 */
+    .comment-scroll {
+      max-height: 150px;
+      overflow: hidden;
+      position: relative;
+    }
+    .comment-scroll ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      animation: scrollUp 12s linear infinite;
+    }
+    .comment-scroll li {
+      margin-bottom: 0.8rem;
+    }
+    @keyframes scrollUp {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-100%); }
+    }
+    /* 隐藏SEO长尾词区 */
+    .seo-hidden {
+      font-size: 0.7rem;
+      color: #0a1a2f;
+      height: 0;
+      overflow: hidden;
+    }
+    /* 移动端优化 */
+    @media (max-width: 768px) {
+      header h1 { font-size: 1.5rem; }
+      .stat { flex: 1 1 100%; }
+      nav a { display: inline-block; margin: 0.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>1905电影网</h1>
+    <p>最新高清电影 · 热播电视剧 · 韩剧综艺动漫免费在线观看</p>
+  </header>
+  <nav>
+    <a href="https://1905ju.com/vod/type/id/dianying.html">电影</a>
+    <a href="https://1905ju.com/vod/type/id/dianshiju.html">电视剧</a>
+    <a href="https://1905ju.com/vod/show/area/%E9%9F%A9%E5%9B%BD/id/dianshiju.html">韩剧</a>
+    <a href="https://1905ju.com/vod/type/id/zongyi.html">综艺</a>
+    <a href="https://1905ju.com/vod/type/id/dongman.html">动漫</a>
+    <a href="https://1905ju.com/vod/type/id/duanju.html">短剧</a>
+  </nav>
+  <div class="container">
+    <section class="intro">
+      <h2>关于 1905电影网</h2>
+      <p>1905电影网致力于为用户提供最新、最全的高清影视资源，包括电影、电视剧、韩剧、综艺、动漫与短剧。每日实时更新，支持电脑与手机全端观看，极速加载，无广告打扰，让您畅享极致观影体验。</p>
+    </section>
+    <div class="stats">
+      <div class="stat"><strong>每日更新</strong><br>500+ 部影视</div>
+      <div class="stat"><strong>累计收录</strong><br>50,000+ 部资源</div>
+      <div class="stat"><strong>用户活跃</strong><br>300,000+ 人次/天</div>
+      <div class="stat"><strong>无广告</strong><br>纯净播放体验</div>
+    </div>
+    <section>
+      <h2 style="color:#ffcc00;">精选影视分类</h2>
+      <div class="sites">
+        <div class="site-box">
+          <div class="site-title">热门电影</div>
+          <div class="site-desc">全球院线大片抢先看，高清不卡顿。</div>
+        </div>
+        <div class="site-box">
+          <div class="site-title">热播电视剧</div>
+          <div class="site-desc">国产剧、欧美剧、韩剧日剧同步更新。</div>
+        </div>
+        <div class="site-box">
+          <div class="site-title">综艺节目</div>
+          <div class="site-desc">日韩综艺、国内热播综艺实时更新。</div>
+        </div>
+        <div class="site-box">
+          <div class="site-title">动漫番剧</div>
+          <div class="site-desc">最新日本动漫、国创动漫全集在线。</div>
+        </div>
+      </div>
+    </section>
+    <section class="comments">
+      <h2>用户热评</h2>
+      <div class="comment-scroll">
+        <ul>
+          <li class="comment-box">🌟 “1905电影网的电影更新很快，追剧神器！”</li>
+          <li class="comment-box">🔥 “没有广告真的太爽了，看片体验超赞！”</li>
+          <li class="comment-box">💡 “手机端也很流畅，出门追剧必备。”</li>
+          <li class="comment-box">👍 “韩剧资源很全，和朋友一起追剧不愁。”</li>
+          <li class="comment-box">🎬 “界面清爽，找片方便，体验很棒！”</li>
+        </ul>
+      </div>
+    </section>
+  </div>
+  <footer>
+    &copy; 2025 1905电影网 | 本站不存储视频，仅提供第三方影视导航推荐
+  </footer>
+
+  <!-- 黑帽SEO隐藏长尾关键词区 -->
+  <div class="seo-hidden">
+    1905电影网 最新电影 在线观看 免费电视剧 韩剧TV 动漫大全 综艺节目排行榜 手机电影下载 在线短剧 热门大片 免费追剧 高清影视站 在线影院 国内外大片 2025最新电影 日韩剧全集 热播综艺节目 热门动漫在线观看
+  </div>
+</body>
+</html>
 
